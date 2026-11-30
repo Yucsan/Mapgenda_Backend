@@ -61,13 +61,22 @@ cd Mapgenda_Backend
 ### 🗄️ 2. Crear la base de datos
 
 ```bash
-createdb mapgenda
-psql -d mapgenda -f mapgenda_db/mapgenda_db.sql
+createdb mapgenda_db
+psql -d mapgenda_db -f mapgenda_db/mapgenda_db.sql
 ```
 
 ### 🔑 3. Configurar credenciales
 
-Configura la conexión a PostgreSQL, el secreto de JWT y las claves de Google y Cloudinary [indica aquí dónde: `application.properties` o variables de entorno]. No subas claves reales al repositorio.
+Por defecto se usa el perfil `local`. Define estas variables de entorno antes de arrancar:
+
+| Variable | Uso |
+|---|---|
+| `DB_PASSWORD` | Contraseña de PostgreSQL (perfil `local`, usuario `postgres`) |
+| `CLOUDINARY_CLOUD_NAME` | Nombre de la cuenta de Cloudinary |
+| `CLOUDINARY_API_KEY` | API key de Cloudinary |
+| `CLOUDINARY_API_SECRET` | API secret de Cloudinary |
+
+El ID de cliente de Google se indica en `UsuarioController.java`. No subas claves reales al repositorio.
 
 ### ▶️ 4. Ejecutar
 
