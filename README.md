@@ -1,5 +1,7 @@
 # 🛠️ Mapgenda Backend
 
+[English version](README.en.md)
+
 API REST desarrollada en Java con Spring Boot, diseñada para servir como backend de la aplicación móvil **Mapgenda**. Se encarga de la autenticación de usuarios, el almacenamiento en la nube, la gestión de contenidos multimedia y la sincronización de datos entre el cliente móvil y servicios de terceros como **Google Sign-In** y **Cloudinary**.
 
 ---
